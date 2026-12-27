@@ -1,5 +1,7 @@
 # Balance Racing Game
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Balance-Racing-Game/)**
+
 A small Unity driving game about keeping your car balanced on the track. Drive to the goal while managing speed and rotation so the car stays upright and on course.
 
 ## Gameplay / Features
